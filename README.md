@@ -7,6 +7,10 @@
 <h1 align="center">TaskbarNeko</h1>
 
 <p align="center">
+  <img src="TaskbarNeko-preview.gif" alt="TaskbarNeko in action on the Windows taskbar">
+</p>
+
+<p align="center">
   <strong>A little cat on your Windows taskbar.</strong><br>
   The busier your CPU, the faster it runs.
 </p>

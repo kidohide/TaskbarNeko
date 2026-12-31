@@ -7,6 +7,10 @@
 <h1 align="center">TaskbarNeko</h1>
 
 <p align="center">
+  <img src="TaskbarNeko-preview.gif" alt="Windows のタスクバーで動く TaskbarNeko の猫">
+</p>
+
+<p align="center">
   <strong>Windows のタスクバーに、小さな猫が一匹。</strong><br>
   CPU 使用率が上がるほど、足取りも速くなります。
 </p>
